@@ -1,0 +1,2 @@
+pycryptodome==3.19.1
+hypothesis>=6.0.0
